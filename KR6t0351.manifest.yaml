@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0351/v1
+canonical_location: https://kanripo.org/bkk/KR6t0351/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0351_001.yaml, hash: 'sha256:32fe6b99d2562e1374587616d7c7c7e825f72372c1e70c0b5a364b60b4ea5b56'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0351_001.markers.yaml, hash: 'sha256:6d4dd4441b0beb05d11f02fe3a21b18fed1b40891981dd3de5da2ce105c38ddd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10025
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0351_T_001-0576a12.h.1
+    span:
+    - body
+    - 0
+    - 10025
+  label: 西山復古篇
+  type: section
+  level: 2
+metadata:
+  title: 西山復古篇
+  identifiers:
+    krp: KR6t0351
+    canon: T
+    vol: '83'
+    'no': '2645'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0351.xml
+  edition:
+    short: bkk
+hash: sha256:657c59613400640f49660300c1bbac7a07aeb7f7ae9e5bd5c4b616b7046e8796
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

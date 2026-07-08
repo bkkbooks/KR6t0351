@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0351/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0351/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0351_001-T.yaml, hash: 'sha256:4a469d245f6dba9c35ce659c825d2b3a0361eb9b5e8938dc3bba33a9cbef5755'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0351_001-T.markers.yaml, hash: 'sha256:cf6249f34b73319a02b52f32f4dcc34f2e535b829293faf90ef47be1d58351d0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10025
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0351_T_001-0576a12.h.1
+    span:
+    - body
+    - 0
+    - 10025
+  label: 西山復古篇
+  type: section
+  level: 2
+metadata:
+  title: 西山復古篇
+  identifiers:
+    krp: KR6t0351
+    canon: T
+    vol: '83'
+    'no': '2645'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0351.xml
+  edition:
+    short: T
+hash: sha256:dc5e1f121e4127587303b0f0ec72ad0249241b5984e8c5754024fc8e1c81051f
